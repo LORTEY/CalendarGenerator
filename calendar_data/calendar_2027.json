@@ -1,0 +1,388 @@
+{
+  "year": 2027,
+  "months": {},
+  "categories": {
+    "TestStorage": {
+      "name": "TestStorage",
+      "color": "#FF0000",
+      "bg_color": "#FFF0F0",
+      "font": {
+        "family": "DejaVu Sans",
+        "size": 8,
+        "color": "#CC0000",
+        "bold": true,
+        "italic": false
+      },
+      "icon": "",
+      "style": {
+        "bg_color": "#FFF0F0",
+        "weekend_bg_color": "#F0F0F0",
+        "day_number_font": {
+          "family": "DejaVu Sans",
+          "size": 14,
+          "color": "#FF0000",
+          "bold": true,
+          "italic": false
+        },
+        "name_day_font": {
+          "family": "DejaVu Sans",
+          "size": 8,
+          "color": "#666666",
+          "bold": false,
+          "italic": false
+        },
+        "event_font": {
+          "family": "DejaVu Sans",
+          "size": 8,
+          "color": "#333333",
+          "bold": false,
+          "italic": false
+        },
+        "icon": "",
+        "icon_size": 16,
+        "icon_font": {
+          "family": "JetBrainsMono Nerd Font",
+          "size": 16,
+          "color": "#FF0000",
+          "bold": false,
+          "italic": false
+        },
+        "icon_placement": "both",
+        "border_color": "#CCCCCC",
+        "border_width": 1,
+        "layout": {
+          "mode": "linear",
+          "element_order": [
+            "day_number",
+            "name_day",
+            "events",
+            "icon"
+          ],
+          "spacing": 2,
+          "padding": 5,
+          "alignment": "left",
+          "show_day_number": true,
+          "show_name_day": true,
+          "show_events": true,
+          "show_icon": true,
+          "placements": [
+            {
+              "element": "day_number",
+              "position": "top_left",
+              "x": 0.0,
+              "y": 0.0,
+              "align_x": "left",
+              "align_y": "top",
+              "max_width_pct": 1.0,
+              "max_height_pct": 1.0,
+              "visible": true
+            },
+            {
+              "element": "name_day",
+              "position": "top_left",
+              "x": 0.0,
+              "y": 0.15,
+              "align_x": "left",
+              "align_y": "top",
+              "max_width_pct": 1.0,
+              "max_height_pct": 1.0,
+              "visible": true
+            },
+            {
+              "element": "events",
+              "position": "top_left",
+              "x": 0.0,
+              "y": 0.3,
+              "align_x": "left",
+              "align_y": "top",
+              "max_width_pct": 1.0,
+              "max_height_pct": 1.0,
+              "visible": true
+            },
+            {
+              "element": "icon",
+              "position": "top_right",
+              "x": 0.0,
+              "y": 0.0,
+              "align_x": "right",
+              "align_y": "top",
+              "max_width_pct": 1.0,
+              "max_height_pct": 1.0,
+              "visible": true
+            }
+          ]
+        }
+      },
+      "layout": null
+    }
+  },
+  "global_cell_width": 120,
+  "global_cell_height": 100,
+  "weekend_colors": {
+    "saturday": "#E8F0FE",
+    "sunday": "#FCE8E8"
+  },
+  "default_weekday_style": {
+    "bg_color": "#FFFFFF",
+    "weekend_bg_color": "#F0F0F0",
+    "day_number_font": {
+      "family": "DejaVu Sans",
+      "size": 10,
+      "color": "#000000",
+      "bold": false,
+      "italic": false
+    },
+    "name_day_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "event_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#333333",
+      "bold": false,
+      "italic": false
+    },
+    "icon": "",
+    "icon_size": 16,
+    "icon_font": {
+      "family": "JetBrainsMono Nerd Font",
+      "size": 16,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "icon_placement": "both",
+    "border_color": "#CCCCCC",
+    "border_width": 1,
+    "layout": {
+      "mode": "linear",
+      "element_order": [
+        "day_number",
+        "name_day",
+        "events",
+        "icon"
+      ],
+      "spacing": 2,
+      "padding": 5,
+      "alignment": "left",
+      "show_day_number": true,
+      "show_name_day": true,
+      "show_events": true,
+      "show_icon": true,
+      "placements": [
+        {
+          "element": "day_number",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.0,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "name_day",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.15,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "events",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.3,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "icon",
+          "position": "top_right",
+          "x": 0.0,
+          "y": 0.0,
+          "align_x": "right",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "default_weekend_style": {
+    "bg_color": "#F0F0F0",
+    "weekend_bg_color": "#E8E8E8",
+    "day_number_font": {
+      "family": "DejaVu Sans",
+      "size": 10,
+      "color": "#000000",
+      "bold": false,
+      "italic": false
+    },
+    "name_day_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "event_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#333333",
+      "bold": false,
+      "italic": false
+    },
+    "icon": "",
+    "icon_size": 16,
+    "icon_font": {
+      "family": "JetBrainsMono Nerd Font",
+      "size": 16,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "icon_placement": "both",
+    "border_color": "#CCCCCC",
+    "border_width": 1,
+    "layout": {
+      "mode": "linear",
+      "element_order": [
+        "day_number",
+        "name_day",
+        "events",
+        "icon"
+      ],
+      "spacing": 2,
+      "padding": 5,
+      "alignment": "left",
+      "show_day_number": true,
+      "show_name_day": true,
+      "show_events": true,
+      "show_icon": true,
+      "placements": [
+        {
+          "element": "day_number",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.0,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "name_day",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.15,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "events",
+          "position": "top_left",
+          "x": 0.0,
+          "y": 0.3,
+          "align_x": "left",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        },
+        {
+          "element": "icon",
+          "position": "top_right",
+          "x": 0.0,
+          "y": 0.0,
+          "align_x": "right",
+          "align_y": "top",
+          "max_width_pct": 1.0,
+          "max_height_pct": 1.0,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "language": "en",
+  "month_abbreviation": 0,
+  "day_abbreviation": 1,
+  "global_layout": {
+    "mode": "linear",
+    "element_order": [
+      "day_number",
+      "name_day",
+      "events",
+      "icon"
+    ],
+    "spacing": 2,
+    "padding": 5,
+    "alignment": "left",
+    "show_day_number": true,
+    "show_name_day": true,
+    "show_events": true,
+    "show_icon": true,
+    "placements": [
+      {
+        "element": "day_number",
+        "position": "top_left",
+        "x": 0.0,
+        "y": 0.0,
+        "align_x": "left",
+        "align_y": "top",
+        "max_width_pct": 1.0,
+        "max_height_pct": 1.0,
+        "visible": true
+      },
+      {
+        "element": "name_day",
+        "position": "top_left",
+        "x": 0.0,
+        "y": 0.15,
+        "align_x": "left",
+        "align_y": "top",
+        "max_width_pct": 1.0,
+        "max_height_pct": 1.0,
+        "visible": true
+      },
+      {
+        "element": "events",
+        "position": "top_left",
+        "x": 0.0,
+        "y": 0.3,
+        "align_x": "left",
+        "align_y": "top",
+        "max_width_pct": 1.0,
+        "max_height_pct": 1.0,
+        "visible": true
+      },
+      {
+        "element": "icon",
+        "position": "top_right",
+        "x": 0.0,
+        "y": 0.0,
+        "align_x": "right",
+        "align_y": "top",
+        "max_width_pct": 1.0,
+        "max_height_pct": 1.0,
+        "visible": true
+      }
+    ]
+  }
+}

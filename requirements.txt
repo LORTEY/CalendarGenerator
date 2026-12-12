@@ -1,0 +1,9 @@
+# Calendar Generator Requirements
+# Core dependencies
+Pillow>=10.0.0
+
+# Optional: for better font support on Linux
+# fonttools>=4.40.0
+
+# Standard library modules used (no install needed):
+# tkinter, calendar, json, datetime, os, sys, pathlib, typing, dataclasses, enum

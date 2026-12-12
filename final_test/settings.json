@@ -1,0 +1,81 @@
+{
+  "categories": {
+    "Test": {
+      "name": "Test",
+      "color": "#123456",
+      "bg_color": "#FFF0F0",
+      "font": {
+        "family": "DejaVu Sans",
+        "size": 8,
+        "color": "#CC0000",
+        "bold": true,
+        "italic": false
+      },
+      "icon": ""
+    }
+  },
+  "global_cell_width": 120,
+  "global_cell_height": 100,
+  "weekend_colors": {
+    "saturday": "#E8F0FE",
+    "sunday": "#FCE8E8"
+  },
+  "default_weekday_style": {
+    "bg_color": "#FFFFFF",
+    "weekend_bg_color": "#F0F0F0",
+    "day_number_font": {
+      "family": "DejaVu Sans",
+      "size": 10,
+      "color": "#000000",
+      "bold": false,
+      "italic": false
+    },
+    "name_day_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "event_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#333333",
+      "bold": false,
+      "italic": false
+    },
+    "icon": "",
+    "icon_size": 16,
+    "border_color": "#CCCCCC",
+    "border_width": 1
+  },
+  "default_weekend_style": {
+    "bg_color": "#F0F0F0",
+    "weekend_bg_color": "#E8E8E8",
+    "day_number_font": {
+      "family": "DejaVu Sans",
+      "size": 10,
+      "color": "#000000",
+      "bold": false,
+      "italic": false
+    },
+    "name_day_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#666666",
+      "bold": false,
+      "italic": false
+    },
+    "event_font": {
+      "family": "DejaVu Sans",
+      "size": 8,
+      "color": "#333333",
+      "bold": false,
+      "italic": false
+    },
+    "icon": "",
+    "icon_size": 16,
+    "border_color": "#CCCCCC",
+    "border_width": 1
+  }
+}
